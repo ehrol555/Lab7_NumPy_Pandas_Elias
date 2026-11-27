@@ -1,0 +1,14 @@
+SENSITIVITY REPORT - SECOM (Fail minus Pass mean difference)
+Seed: 261127 | SEED_DIGIT: 7 | Bootstrap repetitions: 270
+Selected features: Feature_087, Feature_128, Feature_130, Feature_359, Feature_468
+Strategy A = available-case. Strategy B = median imputation (full-dataset medians).
+
+Features with changed difference sign: 0
+Features with changed ranking       : 0
+Largest change in mean difference   : 0.369621 (Feature_468)
+Features whose 95% CI excludes zero  : A = 2, B = 2
+Reproducibility verified            : True
+
+Interpretation:
+Direction and ranking were identical under both strategies, so the conclusions are stable to the preprocessing choice.
+Features whose CI includes zero do not show a reliable Fail-vs-Pass difference. Imputing with the median pulls values toward the center, which can shrink the spread and the difference.
